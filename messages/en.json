@@ -88,5 +88,13 @@
       "unauthorized": "This account has no access.",
       "failed": "Sign-in failed. Try again."
     }
+  },
+  "docs": {
+    "kind": "Document kind",
+    "add": "Add file",
+    "uploading": "Uploading to OneDrive… {pct}%",
+    "added": "Added.",
+    "failed": "The upload failed. Try again.",
+    "needSignIn": "Files go to OneDrive: sign in with Microsoft."
   }
 }

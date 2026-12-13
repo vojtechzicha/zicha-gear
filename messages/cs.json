@@ -88,5 +88,13 @@
       "unauthorized": "Tento účet nemá přístup.",
       "failed": "Přihlášení se nepovedlo. Zkuste to znovu."
     }
+  },
+  "docs": {
+    "kind": "Druh dokumentu",
+    "add": "Přidat soubor",
+    "uploading": "Nahrávám na OneDrive… {pct} %",
+    "added": "Přidáno.",
+    "failed": "Nahrání se nepovedlo. Zkuste to znovu.",
+    "needSignIn": "Soubory jdou na OneDrive: přihlaste se účtem Microsoft."
   }
 }

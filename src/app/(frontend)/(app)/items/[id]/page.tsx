@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { breadcrumb, connectionsFor, getItem, placeTree, relId, serviceFor } from '@/lib/gear/queries'
 import { Tag } from '@/components/gear/Tag'
+import { AddDocument } from '@/components/gear/AddDocument'
 import { CATEGORIES, DOC_KINDS, ITEM_KINDS, ITEM_STATUSES, MEDIA, NETWORKS, SERVICE_KINDS } from '@/collections/labels'
 import { fmtDate, fmtMoney, lbl } from '@/lib/gear/format'
 import { daysLeft, warrantyState } from '@/lib/gear/warranty'
@@ -78,6 +79,7 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
               ))}
             </ul>
           )}
+          <AddDocument itemId={item.id} purchaseId={purchase?.id} kinds={DOC_KINDS.map((k) => ({ value: k.value, label: k.label[locale] }))} />
         </section>
       </div>
 
