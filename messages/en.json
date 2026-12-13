@@ -1,0 +1,92 @@
+{
+  "noTag": "no tag",
+  "common": {
+    "edit": "Edit"
+  },
+  "count": {
+    "items": "{n, plural, =0 {nothing} one {# item} other {# items}}"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "overview": "Overview",
+    "items": "All items",
+    "warranties": "Warranties",
+    "unplaced": "No place",
+    "places": "Places",
+    "admin": "Admin",
+    "signOut": "Sign out"
+  },
+  "search": {
+    "label": "Search",
+    "placeholder": "Name, model, serial number, MAC…"
+  },
+  "overview": {
+    "title": "Home",
+    "summary": "{items, plural, one {# item} other {# items}} in {places, plural, one {# place} other {# places}}",
+    "plan": "Floor plan",
+    "noPlan": "No floor plan yet.",
+    "attention": "Needs attention",
+    "warrantiesEnding": "Warranties ending or just ended",
+    "unplaced": "Items with no place",
+    "noPurchase": "Devices with no proof of purchase",
+    "importHint": "Invoices and warranties come with the Alza, Mail and Fakturoid imports."
+  },
+  "place": {
+    "breadcrumb": "Where it is",
+    "inside": "Inside",
+    "wiringAria": "Wiring diagram: {place}",
+    "wiringHint": "Dashed boxes are things elsewhere that a cable from here reaches. Click a box to open the item.",
+    "here": "Right here ({n})",
+    "below": "In places inside ({n})",
+    "empty": "Nothing is kept right here.",
+    "wiring_av": "Wiring: picture and sound",
+    "wiring_net": "Wiring: network and power"
+  },
+  "item": {
+    "noPlace": "No place",
+    "kind": "Kind",
+    "status": "Status",
+    "model": "Model",
+    "serial": "Serial number",
+    "quantity": "Quantity",
+    "spec": "Spec",
+    "network": "Network",
+    "paperwork": "Paperwork and warranty",
+    "bought": "Bought",
+    "order": "Order",
+    "price": "Price",
+    "business": "business",
+    "noPurchase": "No proof of purchase yet.",
+    "warrantyUntil": "Under warranty until {date}, {days, plural, one {# day} other {# days}} left",
+    "warrantyEnded": "Warranty ended {date}",
+    "noWarranty": "No warranty entered.",
+    "connections": "Connections ({n})",
+    "noConnections": "No connections recorded.",
+    "history": "History",
+    "moved": "Moved from {from} to {to}",
+    "recorded": "Recorded",
+    "placeGuessed": "place not confirmed"
+  },
+  "items": {
+    "all": "All items",
+    "searchFor": "Search: {q}",
+    "unplaced": "Items with no place",
+    "noPurchase": "Devices with no proof of purchase",
+    "noMatch": "Nothing matches. Try part of the name, the model or the serial number.",
+    "none": "Nothing here."
+  },
+  "warranty": {
+    "active": "Running",
+    "expired": "Ended",
+    "daysLeft": "{n, plural, one {# day left} other {# days left}}",
+    "empty": "No item has a warranty yet. They arrive with the invoices from the imports, or enter one on the item in the admin."
+  },
+  "login": {
+    "tagline": "Household electronics register",
+    "button": "Sign in with Microsoft",
+    "errors": {
+      "unauthorized": "This account has no access.",
+      "failed": "Sign-in failed. Try again."
+    }
+  }
+}

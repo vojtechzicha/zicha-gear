@@ -1,0 +1,92 @@
+{
+  "noTag": "bez štítku",
+  "common": {
+    "edit": "Upravit"
+  },
+  "count": {
+    "items": "{n, plural, =0 {nic} one {# věc} few {# věci} other {# věcí}}"
+  },
+  "nav": {
+    "label": "Hlavní navigace",
+    "overview": "Přehled",
+    "items": "Všechny věci",
+    "warranties": "Záruky",
+    "unplaced": "Bez místa",
+    "places": "Místa",
+    "admin": "Administrace",
+    "signOut": "Odhlásit"
+  },
+  "search": {
+    "label": "Hledat",
+    "placeholder": "Název, model, sériové číslo, MAC…"
+  },
+  "overview": {
+    "title": "Domácnost",
+    "summary": "{items, plural, one {# věc} few {# věci} other {# věcí}} na {places, plural, one {# místě} other {# místech}}",
+    "plan": "Půdorys",
+    "noPlan": "Zatím žádný půdorys.",
+    "attention": "Co chce pozornost",
+    "warrantiesEnding": "Záruky, které končí nebo skončily",
+    "unplaced": "Věci bez místa",
+    "noPurchase": "Zařízení bez dokladu o nákupu",
+    "importHint": "Doklady a záruky doplní import z Alzy, Mailu a Fakturoidu."
+  },
+  "place": {
+    "breadcrumb": "Kde to je",
+    "inside": "Uvnitř",
+    "wiringAria": "Schéma zapojení: {place}",
+    "wiringHint": "Čárkované rámečky jsou věci jinde, na které vede kabel odsud. Kliknutím na rámeček otevřete věc.",
+    "here": "Přímo tady ({n})",
+    "below": "V podřízených místech ({n})",
+    "empty": "Přímo tady nic není.",
+    "wiring_av": "Zapojení: obraz a zvuk",
+    "wiring_net": "Zapojení: síť a napájení"
+  },
+  "item": {
+    "noPlace": "Bez místa",
+    "kind": "Druh",
+    "status": "Stav",
+    "model": "Model",
+    "serial": "Sériové číslo",
+    "quantity": "Počet",
+    "spec": "Parametry",
+    "network": "Síť",
+    "paperwork": "Doklady a záruka",
+    "bought": "Koupeno",
+    "order": "Objednávka",
+    "price": "Cena",
+    "business": "firemní",
+    "noPurchase": "Chybí doklad o nákupu.",
+    "warrantyUntil": "Záruka do {date}, zbývá {days, plural, one {# den} few {# dny} other {# dní}}",
+    "warrantyEnded": "Záruka skončila {date}",
+    "noWarranty": "Záruka není zadaná.",
+    "connections": "Zapojení ({n})",
+    "noConnections": "Žádné evidované zapojení.",
+    "history": "Historie",
+    "moved": "Přesunuto z {from} do {to}",
+    "recorded": "Zaevidováno",
+    "placeGuessed": "místo nepotvrzené"
+  },
+  "items": {
+    "all": "Všechny věci",
+    "searchFor": "Hledání: {q}",
+    "unplaced": "Věci bez místa",
+    "noPurchase": "Zařízení bez dokladu",
+    "noMatch": "Nic takového tu není. Zkuste část názvu, model nebo sériové číslo.",
+    "none": "Tady nic není."
+  },
+  "warranty": {
+    "active": "Platné",
+    "expired": "Skončené",
+    "daysLeft": "{n, plural, one {zbývá # den} few {zbývají # dny} other {zbývá # dní}}",
+    "empty": "Zatím žádná věc nemá zadanou záruku. Doplní se s doklady z importu, nebo ji zadejte u věci v administraci."
+  },
+  "login": {
+    "tagline": "Evidence elektroniky v domácnosti",
+    "button": "Přihlásit se účtem Microsoft",
+    "errors": {
+      "unauthorized": "Tento účet nemá přístup.",
+      "failed": "Přihlášení se nepovedlo. Zkuste to znovu."
+    }
+  }
+}
